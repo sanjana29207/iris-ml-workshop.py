@@ -19,3 +19,5 @@ y_pred = model.predict(y_test)
 
 print("Accuracy:", accuracy_score(x_test, x_pred))
 print("\nClassification report:\n", classification_report(x_test, x_pred, target_names=iris.target_names))
+print(thank you)
+
