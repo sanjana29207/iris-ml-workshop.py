@@ -12,10 +12,10 @@ y = pd.Series(iris.target)
 
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.5, random_state=68)
 
-model = LogisticRegression(max_iter=300)
+model = Logisticregression(max_iter=300)
 model.fit(X_train, y_train)
 
-y_pred = model.predict(X_test)
+y_pred = model.predict(y_test)
 
-print("Accuracy:", accuracy_score(y_test, y_pred))
-print("\nClassification Report:\n", classification_report(y_test, y_pred, target_names=iris.target_names))
+print("Accuracy:", accuracy_score(x_test, x_pred))
+print("\nClassification report:\n", classification_report(x_test, x_pred, target_names=iris.target_names))
